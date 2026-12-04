@@ -1,0 +1,1 @@
+The paper (LaTeX source, bibliography, figures and PDF) is not included in this release candidate. Whether and when to include it depends on the journal's pre-publication and anonymous-review policy and is decided by the research lead. The reproduction package is self-contained without it.

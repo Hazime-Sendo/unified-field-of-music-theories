@@ -1,0 +1,106 @@
+{
+ "_run": {
+  "finished_epoch": 1796080810.5,
+  "python": "3.13.18",
+  "seconds": 71.3,
+  "started_epoch": 1796080739.2,
+  "unit": "residual_dependence"
+ },
+ "caveat": "Gen returning nothing for a stripped residual is an implementation property, not a proof of necessity; the proved statements are T3(f),(g).",
+ "modes": {
+  "B1_U_reaches_same_rule": {
+   "blocks_B1U": [
+    6
+   ],
+   "blocks_residual_union": 6,
+   "same_pair_set_as_union_of_residual_candidates": 10,
+   "seeds": 10
+  },
+  "first": {
+   "V2_failures": 0,
+   "mean_rule_pairs": 31,
+   "no_candidate": 0,
+   "repairs_own_image": 2,
+   "signatures": 6
+  },
+  "full": {
+   "V2_failures": 0,
+   "mean_rule_pairs": 54,
+   "no_candidate": 0,
+   "repairs_own_image": 6,
+   "signatures": 6
+  },
+  "stripped": {
+   "V2_failures": 0,
+   "mean_rule_pairs": null,
+   "no_candidate": 6,
+   "repairs_own_image": 0,
+   "signatures": 6
+  },
+  "swapped_other_residual": {
+   "repairs_target": 2,
+   "trials": 30
+  },
+  "types_coarse": {
+   "V2_failures": 0,
+   "mean_rule_pairs": 550,
+   "no_candidate": 0,
+   "repairs_own_image": 6,
+   "signatures": 6
+  }
+ },
+ "signatures": [
+  [
+   [
+    "Cmaj7",
+    "Dm7"
+   ]
+  ],
+  [
+   [
+    "Cmaj7",
+    "Dm7"
+   ],
+   [
+    "Dm7",
+    "Bm7b5"
+   ]
+  ],
+  [
+   [
+    "Cmaj7",
+    "Fmaj7"
+   ],
+   [
+    "Fmaj7",
+    "Bm7b5"
+   ]
+  ],
+  [
+   [
+    "Cmaj7",
+    "Fmaj7"
+   ],
+   [
+    "Fmaj7",
+    "Cmaj7"
+   ]
+  ],
+  [
+   [
+    "Cmaj7",
+    "Fmaj7"
+   ],
+   [
+    "Fmaj7",
+    "G7"
+   ]
+  ],
+  [
+   [
+    "Dm7",
+    "Bm7b5"
+   ]
+  ]
+ ]
+}

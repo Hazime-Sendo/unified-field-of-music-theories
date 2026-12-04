@@ -1,0 +1,29 @@
+test_phaseb_melody_enters_profile (__main__.TestExchange.test_phaseb_melody_enters_profile) ... ok
+test_pins_and_readonly (__main__.TestExchange.test_pins_and_readonly) ... ok
+test_translation_tables (__main__.TestExchange.test_translation_tables) ... ok
+test_wrong_hash_is_refused (__main__.TestExchange.test_wrong_hash_is_refused) ... ok
+test_in_domain (__main__.TestFiveCaseKinds.test_in_domain) ... ok
+test_input_validation_raises (__main__.TestFiveCaseKinds.test_input_validation_raises) ... ok
+test_insufficient_input (__main__.TestFiveCaseKinds.test_insufficient_input) ... ok
+test_out_of_domain_polyphonic (__main__.TestFiveCaseKinds.test_out_of_domain_polyphonic) ... ok
+test_out_of_domain_transform (__main__.TestFiveCaseKinds.test_out_of_domain_transform) ... ok
+test_unsupported_and_not_evaluated (__main__.TestFiveCaseKinds.test_unsupported_and_not_evaluated) ... ok
+test_composition_associative (__main__.TestGuaranteesAgainstBruteForce.test_composition_associative) ... ok
+test_composition_counterexample (__main__.TestGuaranteesAgainstBruteForce.test_composition_counterexample) ... ok
+test_guarantees_hold (__main__.TestGuaranteesAgainstBruteForce.test_guarantees_hold) ... ok
+test_profile_depends_only_on_endpoints (__main__.TestGuaranteesAgainstBruteForce.test_profile_depends_only_on_endpoints) ... ok
+test_residual_not_additive (__main__.TestGuaranteesAgainstBruteForce.test_residual_not_additive) ... ok
+test_transitivity_equal_properties (__main__.TestGuaranteesAgainstBruteForce.test_transitivity_equal_properties) ... ok
+test_plan_a_lexmin_and_unused_third_component (__main__.TestS3.test_plan_a_lexmin_and_unused_third_component) ... ok
+test_plan_b_differs_from_plan_a_sometimes (__main__.TestS3.test_plan_b_differs_from_plan_a_sometimes) ... ok
+test_dp_equals_bruteforce_and_bound (__main__.TestS4.test_dp_equals_bruteforce_and_bound) ... ok
+test_r_empty_is_not_a_number (__main__.TestS4.test_r_empty_is_not_a_number) ... ok
+test_strict_examples_from_gate1 (__main__.TestS4.test_strict_examples_from_gate1) ... ok
+test_display_never_preserved_for_non_evaluated (__main__.TestStates.test_display_never_preserved_for_non_evaluated) ... ok
+test_invariants (__main__.TestStates.test_invariants) ... ok
+test_legacy_mapping (__main__.TestStates.test_legacy_mapping) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.997s
+
+OK

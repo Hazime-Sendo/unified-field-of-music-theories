@@ -1,0 +1,31 @@
+[run] model_a
+[model_a] done in 0.01 s
+[run] model_c
+[model_c] done in 17.92 s
+[run] compare
+[compare] RGD done
+[compare] B1-S budget 5 done
+[compare] B1-S budget 20 done
+[compare] B1-S budget 100 done
+[compare] B1-U backward done
+[compare] done in 254.82 s
+[run] metrics
+[metrics] RGD done
+[metrics] B1-U backward (seed 0) done
+[metrics] B1-U greedy (lookahead 2) done
+[metrics] done in 248.52 s
+[run] residual_dependence
+[residual_dependence] done in 71.3 s
+[run] t6
+[t6] chord_pair abs_interval acc=5 new=7636
+[t6] chord_pair contour acc=5 new=7636
+[t6] chord_pair always_preserved_group acc=5 new=7636
+[t6] chord_pair includes_unsupported_harmonic_function acc=0 new=0
+[t6] finest(identity) abs_interval acc=22 new=1563
+[t6] finest(identity) contour acc=22 new=1563
+[t6] finest(identity) always_preserved_group acc=34 new=1904
+[t6] finest(identity) includes_unsupported_harmonic_function acc=0 new=0
+[t6] done in 61.01 s
+[run] direction
+[direction] done in 0.26 s
+[run] total 653.9 s

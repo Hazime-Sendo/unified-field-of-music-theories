@@ -1,0 +1,56 @@
+{
+ "note": "SHA-256 of Gate 2 candidate01 files (equal to that package's audit/SHA256SUMS.txt) as copied unmodified. 'lf' is the SHA-256 after CRLF/CR->LF and is given for text files only (.py/.json) so that a checkout with converted line endings is recognised and reported as such.",
+ "files": {
+  "scripts/gate2/run_gate2_results.py": {
+   "raw": "e23dd778332f1ae6b784fbab513c99e19b39bfa5bf1289e8c2cb48442109e2ed",
+   "lf": "e23dd778332f1ae6b784fbab513c99e19b39bfa5bf1289e8c2cb48442109e2ed"
+  },
+  "scripts/gate2/src/gate2/__init__.py": {
+   "raw": "fa177369b340a888462d37a76450d7314f10fb294a67ab0139328f6bb255a1cb",
+   "lf": "fa177369b340a888462d37a76450d7314f10fb294a67ab0139328f6bb255a1cb"
+  },
+  "scripts/gate2/src/gate2/exchange.py": {
+   "raw": "437d44e773c73cfa38c7b821491b239379ccb025bc10025f7e238d8bf32f09c5",
+   "lf": "437d44e773c73cfa38c7b821491b239379ccb025bc10025f7e238d8bf32f09c5"
+  },
+  "scripts/gate2/src/gate2/melody.py": {
+   "raw": "305aedb2716f67afccce6b83dec22fefad11ad83d0072db47ea6db27d5500f66",
+   "lf": "305aedb2716f67afccce6b83dec22fefad11ad83d0072db47ea6db27d5500f66"
+  },
+  "scripts/gate2/src/gate2/profile.py": {
+   "raw": "3b349c3d63fe6079ad5ed0b70832ae40b4b9a5b959e26cd034b326d97f8a79ff",
+   "lf": "3b349c3d63fe6079ad5ed0b70832ae40b4b9a5b959e26cd034b326d97f8a79ff"
+  },
+  "scripts/gate2/src/gate2/s3.py": {
+   "raw": "8646a72f265e6de1e0dff15b81ceeaf73e94fb912fda3ddbefd8b651d243dc19",
+   "lf": "8646a72f265e6de1e0dff15b81ceeaf73e94fb912fda3ddbefd8b651d243dc19"
+  },
+  "scripts/gate2/src/gate2/s4.py": {
+   "raw": "25c1d832ba9bb196e86282ead2e13abe5e0cbcbdfda81fb719d843eeb0479824",
+   "lf": "25c1d832ba9bb196e86282ead2e13abe5e0cbcbdfda81fb719d843eeb0479824"
+  },
+  "scripts/gate2/src/gate2/states.py": {
+   "raw": "35f95ee3cd22ba510ac6ca447c436d390a5ef5165c6a79dee297c85243ac1761",
+   "lf": "35f95ee3cd22ba510ac6ca447c436d390a5ef5165c6a79dee297c85243ac1761"
+  },
+  "scripts/gate2/src/gate2/transforms.py": {
+   "raw": "01b83dd7d964d4d65e2619d7167c5195b2d259a9353fc8131ad6378fe4481ff1",
+   "lf": "01b83dd7d964d4d65e2619d7167c5195b2d259a9353fc8131ad6378fe4481ff1"
+  },
+  "scripts/gate2/tests/conftest_path.py": {
+   "raw": "3e4f6a814b2f099a17f455f2b0520d8e70fff6a7f79906a58d91ee311a366c06",
+   "lf": "3e4f6a814b2f099a17f455f2b0520d8e70fff6a7f79906a58d91ee311a366c06"
+  },
+  "scripts/gate2/tests/test_gate2.py": {
+   "raw": "f620bbdc791a79b65b2656835e04efaac532152a8db20e3342a06b472c83a349",
+   "lf": "f620bbdc791a79b65b2656835e04efaac532152a8db20e3342a06b472c83a349"
+  },
+  "scripts/gate2/baseline/gate1_lw003_gate1_results.json": {
+   "raw": "c96f3354191b3e9afb974d1145b7c3764da67400e210250d774527df10c1920f",
+   "lf": "c96f3354191b3e9afb974d1145b7c3764da67400e210250d774527df10c1920f"
+  },
+  "scripts/gate2/baseline/ufmt_stage1_phaseB.zip": {
+   "raw": "6d76926bf1a5f8ac1926f723b439447f2d564f7fc84f659607bba001253eea2d"
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "_run": {
+  "finished_epoch": 1796081177.8,
+  "python": "3.13.18",
+  "seconds": 242.93,
+  "started_epoch": 1796080934.9,
+  "unit": "metrics"
+ },
+ "conditions": {
+  "H": "fixed",
+  "candidate_family": "unions of H-aware type blocks (k=108)",
+  "initial_grammar": "B_H",
+  "n_max": 3,
+  "observation": "identity",
+  "repeats_wall": 5,
+  "targets": 227
+ },
+ "information_budget": {
+  "note": "RGD builds residuals itself (counted in 7). B1-U is GIVEN the target path list; the target list c['targets'] = images of the R1/NONE sources, which was built here with one residual scan over all source paths (cost above). 'with residual/target construction' = run + one scan.",
+  "one_residual_scan_seconds": 0.341,
+  "source_paths": 2727
+ },
+ "methods": {
+  "B1-U backward (seed 0)": {
+   "10_pairs_added": 198,
+   "11_wall_seconds_all": [
+    7.313,
+    7.18,
+    7.086,
+    7.154,
+    7.04
+   ],
+   "11_wall_seconds_instrumented": 7.404,
+   "11_wall_seconds_median_uninstrumented": 7.154,
+   "1_candidates_generated": 109,
+   "1b_pool_construction_seconds": 6.831,
+   "2_distinct_candidates": 110,
+   "3_candidate_evaluations": 110,
+   "4_coverage_calls": 110,
+   "5_acceptance_calls": 1,
+   "5b_acceptance_seconds": 0.003,
+   "6_reachability_computations": 0,
+   "6b_reachability_seconds": 0.0,
+   "7_residual_constructions": 0,
+   "7b_residual_seconds": 0.0,
+   "8_rules_adopted": 1,
+   "9_blocks_added": 6,
+   "added_pair_set_size": 198,
+   "other_seconds_instrumented": 0.57,
+   "update_only_seconds_instrumented": 7.404,
+   "with_target_or_residual_construction_seconds": 7.496
+  },
+  "B1-U greedy (lookahead 2)": {
+   "10_pairs_added": 198,
+   "11_wall_seconds_all": [
+    28.042,
+    28.202,
+    27.597,
+    27.716,
+    27.67
+   ],
+   "11_wall_seconds_instrumented": 28.081,
+   "11_wall_seconds_median_uninstrumented": 27.716,
+   "1_candidates_generated": 109,
+   "1b_pool_construction_seconds": 7.171,
+   "2_distinct_candidates": 11347,
+   "3_candidate_evaluations": 11347,
+   "4_coverage_calls": 11347,
+   "5_acceptance_calls": 1,
+   "5b_acceptance_seconds": 0.004,
+   "6_reachability_computations": 0,
+   "6b_reachability_seconds": 0.0,
+   "7_residual_constructions": 0,
+   "7b_residual_seconds": 0.0,
+   "8_rules_adopted": 1,
+   "9_blocks_added": 6,
+   "added_pair_set_size": 198,
+   "other_seconds_instrumented": 20.906,
+   "update_only_seconds_instrumented": 28.081,
+   "with_target_or_residual_construction_seconds": 28.058
+  },
+  "RGD": {
+   "10_pairs_added": 198,
+   "11_wall_seconds_all": [
+    2.66,
+    2.689,
+    2.777,
+    2.637,
+    2.553
+   ],
+   "11_wall_seconds_instrumented": 2.662,
+   "11_wall_seconds_median_uninstrumented": 2.66,
+   "1_candidates_generated": 5,
+   "1b_pool_construction_seconds": 0.0,
+   "2_distinct_candidates": 5,
+   "3_candidate_evaluations": 5,
+   "4_coverage_calls": 0,
+   "5_acceptance_calls": 5,
+   "5b_acceptance_seconds": 0.004,
+   "6_reachability_computations": 15,
+   "6b_reachability_seconds": 0.212,
+   "7_residual_constructions": 19089,
+   "7b_residual_seconds": 2.372,
+   "8_rules_adopted": 5,
+   "9_blocks_added": 6,
+   "added_pair_set_size": 198,
+   "other_seconds_instrumented": 0.286,
+   "update_only_seconds_instrumented": 0.289,
+   "with_target_or_residual_construction_seconds": 2.66
+  }
+ },
+ "metric_definitions": {
+  "10_pairs_added": "transition pairs added",
+  "11_wall_seconds": "total run time",
+  "1_candidates_generated": "candidate rule objects materialised (RGD: rules returned by Gen; B1-U: type blocks in the pool + the final union rule)",
+  "1b_pool_construction_seconds": "time to build the candidate-family blocks (block_list); B1-U needs the whole pool, RGD builds only the blocks named by residuals",
+  "2_distinct_candidates": "distinct candidate pair sets that were scored or accepted",
+  "3_candidate_evaluations": "distinct candidates evaluated by ANY procedure (coverage score or acceptance)",
+  "4_coverage_calls": "calls of the target-coverage objective (each call checks every target path)",
+  "5_acceptance_calls": "calls of accept() (V1-V5)",
+  "6_reachability_computations": "calls of Grammar.state_paths (enumeration of admissible paths) inside the run",
+  "7_residual_constructions": "calls of residual_of (count) and seconds spent in them",
+  "8_rules_adopted": "rules added to the grammar",
+  "9_blocks_added": "type blocks contained in the added pair set"
+ },
+ "reading_rules": [
+  "Metrics 3,4,5 are different units; their ratio is NOT an 'evaluation reduction rate'.",
+  "Only metrics defined identically for both methods (6 reachability, 8-10 result size, 11 wall time) may be compared directly; even then they are finite-model observations, not performance guarantees."
+ ],
+ "same_added_pair_set_RGD_vs_B1U_backward": true
+}

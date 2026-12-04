@@ -1,0 +1,618 @@
+{
+ "model_a": {
+  "L_source": [
+   [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  ],
+  "L_target_after": [
+   [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   [
+    "a",
+    "d"
+   ],
+   [
+    "a",
+    "d",
+    "e"
+   ]
+  ],
+  "L_target_before": [
+   [
+    "a",
+    "d"
+   ],
+   [
+    "a",
+    "d",
+    "e"
+   ]
+  ],
+  "emergent_not_in_source": [
+   [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ]
+  ],
+  "new": [
+   [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ]
+  ],
+  "stats": {
+   "n0": 2,
+   "n1": 4,
+   "n_accept": 1,
+   "n_candidate": 1,
+   "n_defer": 0,
+   "n_lost": 0,
+   "n_new": 2,
+   "n_rawviol": 0,
+   "n_reject": 0,
+   "n_repaired": 0,
+   "n_res": 1,
+   "n_res_by_class": {
+    "R1": 1
+   },
+   "n_viol": 0,
+   "stopped": "fixpoint"
+  },
+  "trace": [
+   {
+    "V": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "candidate": "rgd[63912f824377]",
+    "checked": "full",
+    "decision": "ACCEPT",
+    "gaps": [
+     [
+      "step_missing",
+      2,
+      [
+       "b",
+       "c"
+      ]
+     ]
+    ],
+    "image": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    "n_after": 4,
+    "n_before": 2,
+    "n_lost": 0,
+    "n_new": 2,
+    "n_pairs": 1,
+    "new_sample": [
+     [
+      "a",
+      "b",
+      "c",
+      "d"
+     ],
+     [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+     ]
+    ],
+    "obj": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    "rclass": "R1",
+    "residual": "ea7c05b77042"
+   }
+  ]
+ },
+ "model_b": {
+  "comparison": {
+   "B0": {
+    "accepted": 0,
+    "coverage": 0.20930232558139536,
+    "n_new": 0,
+    "rules_added": 0
+   },
+   "B1_budget_curve_accept_all_V": [
+    {
+     "N1_mean": 4293,
+     "accepted_mean": 1.5,
+     "budget": 5,
+     "coverage_mean": 0.22425249169435216,
+     "coverage_min": 0.20930232558139536,
+     "n_viol_max": 0
+    },
+    {
+     "N1_mean": 17385.25,
+     "accepted_mean": 5.75,
+     "budget": 20,
+     "coverage_mean": 0.3438538205980066,
+     "coverage_min": 0.20930232558139536,
+     "n_viol_max": 0
+    },
+    {
+     "N1_mean": 103930.25,
+     "accepted_mean": 20,
+     "budget": 50,
+     "coverage_mean": 0.5382059800664452,
+     "coverage_min": 0.2691029900332226,
+     "n_viol_max": 0
+    },
+    {
+     "N1_mean": 270919,
+     "accepted_mean": 41.75,
+     "budget": 100,
+     "coverage_mean": 0.8073089700996677,
+     "coverage_min": 0.8073089700996677,
+     "n_viol_max": 0
+    },
+    {
+     "N1_mean": 287859,
+     "accepted_mean": 46.5,
+     "budget": 200,
+     "coverage_mean": 0.8073089700996677,
+     "coverage_min": 0.8073089700996677,
+     "n_viol_max": 0
+    },
+    {
+     "N1_mean": 287859,
+     "accepted_mean": 46.5,
+     "budget": 400,
+     "coverage_mean": 0.8073089700996677,
+     "coverage_min": 0.8073089700996677,
+     "n_viol_max": 0
+    }
+   ],
+   "B1_matched_budget": {
+    "accept_cap": 5,
+    "budget": 5,
+    "coverage_max": 0.2691029900332226,
+    "coverage_mean": 0.2152823920265781,
+    "coverage_min": 0.20930232558139536,
+    "runs": [
+     {
+      "accepted": 2,
+      "coverage": 0.2691029900332226,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 1080,
+      "n_viol": 0,
+      "seed": 0
+     },
+     {
+      "accepted": 1,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 2160,
+      "n_viol": 0,
+      "seed": 1
+     },
+     {
+      "accepted": 1,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 5832,
+      "n_viol": 0,
+      "seed": 2
+     },
+     {
+      "accepted": 2,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 2196,
+      "n_viol": 0,
+      "seed": 3
+     },
+     {
+      "accepted": 1,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 1296,
+      "n_viol": 0,
+      "seed": 4
+     },
+     {
+      "accepted": 1,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 2160,
+      "n_viol": 0,
+      "seed": 5
+     },
+     {
+      "accepted": 0,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 0,
+      "n_viol": 0,
+      "seed": 6
+     },
+     {
+      "accepted": 1,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 900,
+      "n_viol": 0,
+      "seed": 7
+     },
+     {
+      "accepted": 1,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 1800,
+      "n_viol": 0,
+      "seed": 8
+     },
+     {
+      "accepted": 0,
+      "coverage": 0.20930232558139536,
+      "evaluated": 5,
+      "n_lost": 0,
+      "n_new": 0,
+      "n_viol": 0,
+      "seed": 9
+     }
+    ]
+   },
+   "B1_unaware_of_H": {
+    "accepted": 2,
+    "pool_candidates_with_raw_violation": 0,
+    "pool_size": 108,
+    "rawviol_in_run": 0
+   },
+   "RGD": {
+    "accepted": 5,
+    "coverage": 1.0,
+    "evaluated": 5,
+    "n_new": 10440,
+    "rules_added": 5
+   },
+   "pool_diagnostics_initial_grammar": {
+    "candidates": 108,
+    "fail_V3_retrogression": 4,
+    "fail_V4_no_new_path": 77,
+    "pass_all": 27
+   },
+   "pool_size_H_aware": 108
+  },
+  "residual_census_A_to_B": {
+   "by_class": {
+    "NONE": 126,
+    "R1": 476
+   },
+   "missing_step_chord_pairs(count over residuals)": {
+    "Cmaj7->Dm7": 324,
+    "Cmaj7->Fmaj7": 116,
+    "Dm7->Bm7b5": 108,
+    "Fmaj7->Bm7b5": 24,
+    "Fmaj7->Cmaj7": 8,
+    "Fmaj7->G7": 84
+   }
+  },
+  "residual_dependence": {
+   "distinct_gap_signatures": 6,
+   "other_residual_repairs_target": 2,
+   "other_residual_swapped_in": 30,
+   "own_residual_repairs_target": 6,
+   "stripped_residual_gives_no_candidate": 6
+  },
+  "rgd_A_to_B": {
+   "chord_level": {
+    "L_B": 5,
+    "L_B_after": 20,
+    "emergent": 7,
+    "emergent_examples": [
+     [
+      "Cmaj7",
+      "A7",
+      "Dm7",
+      "G7"
+     ],
+     [
+      "Cmaj7",
+      "C7",
+      "Fmaj7",
+      "Cmaj7"
+     ],
+     [
+      "Cmaj7",
+      "C7",
+      "Fmaj7",
+      "G7"
+     ],
+     [
+      "Cmaj7",
+      "Dm7",
+      "D7",
+      "G7"
+     ],
+     [
+      "Cmaj7",
+      "Dm7",
+      "Db7",
+      "Cmaj7"
+     ],
+     [
+      "Cmaj7",
+      "Fmaj7",
+      "D7",
+      "G7"
+     ],
+     [
+      "Cmaj7",
+      "Fmaj7",
+      "Db7",
+      "Cmaj7"
+     ]
+    ],
+    "new": 15,
+    "new_in_phi_LA": 8,
+    "phi_LA": 10
+   },
+   "conservative_L_B_subset": true,
+   "coverage_after": 1.0,
+   "function_level": {
+    "L_B": 5,
+    "L_B_after": 12,
+    "new": 7
+   },
+   "internal_paths_after": 11916,
+   "internal_paths_before": 1476,
+   "n_viol_independent_recheck": 0,
+   "new_fine": 10440,
+   "new_fine_emergent": 10234,
+   "new_fine_in_phi_LA": 206,
+   "pi_holds_on_all_paths": true,
+   "seconds": 0.83,
+   "stats": {
+    "n0": 1476,
+    "n1": 11916,
+    "n_accept": 5,
+    "n_candidate": 5,
+    "n_defer": 0,
+    "n_lost": 0,
+    "n_new": 10440,
+    "n_rawviol": 0,
+    "n_reject": 0,
+    "n_repaired": 0,
+    "n_res": 469,
+    "n_res_by_class": {
+     "R1": 469
+    },
+    "n_viol": 0,
+    "stopped": "fixpoint"
+   },
+   "targets_not_covered": 0,
+   "updates": [
+    {
+     "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "decision": "ACCEPT",
+     "image_chords": [
+      "Cmaj7",
+      "Fmaj7",
+      "Cmaj7"
+     ],
+     "missing_chord_steps": [
+      "Cmaj7->Fmaj7",
+      "Fmaj7->Cmaj7"
+     ],
+     "n_new": 900,
+     "residual": "773aea5549a5",
+     "rule_pairs": 60
+    },
+    {
+     "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "decision": "ACCEPT",
+     "image_chords": [
+      "Cmaj7",
+      "Fmaj7",
+      "G7"
+     ],
+     "missing_chord_steps": [
+      "Fmaj7->G7"
+     ],
+     "n_new": 3780,
+     "residual": "ef59698dca93",
+     "rule_pairs": 36
+    },
+    {
+     "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "decision": "ACCEPT",
+     "image_chords": [
+      "Cmaj7",
+      "Fmaj7",
+      "Bm7b5",
+      "Cmaj7"
+     ],
+     "missing_chord_steps": [
+      "Fmaj7->Bm7b5"
+     ],
+     "n_new": 900,
+     "residual": "d35da72076ee",
+     "rule_pairs": 36
+    },
+    {
+     "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "decision": "ACCEPT",
+     "image_chords": [
+      "Cmaj7",
+      "Dm7",
+      "G7"
+     ],
+     "missing_chord_steps": [
+      "Cmaj7->Dm7"
+     ],
+     "n_new": 3780,
+     "residual": "3a51a62f5b45",
+     "rule_pairs": 30
+    },
+    {
+     "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "decision": "ACCEPT",
+     "image_chords": [
+      "Cmaj7",
+      "Dm7",
+      "Bm7b5",
+      "Cmaj7"
+     ],
+     "missing_chord_steps": [
+      "Dm7->Bm7b5"
+     ],
+     "n_new": 1080,
+     "residual": "473c15fed3e5",
+     "rule_pairs": 36
+    }
+   ]
+  },
+  "rgd_B_to_A": {
+   "L_A": 602,
+   "L_B": 1476,
+   "by_class": {
+    "NONE": 36,
+    "R4": 180,
+    "R6": 1260
+   },
+   "by_status": {
+    "Evaluated": 216,
+    "Unsupported": 1260
+   },
+   "stats": {
+    "n0": 602,
+    "n1": 602,
+    "n_accept": 0,
+    "n_candidate": 0,
+    "n_defer": 1260,
+    "n_lost": 0,
+    "n_new": 0,
+    "n_rawviol": 0,
+    "n_reject": 0,
+    "n_repaired": 180,
+    "n_res": 1440,
+    "n_res_by_class": {
+     "R4": 180,
+     "R6": 1260
+    },
+    "n_viol": 0,
+    "stopped": "fixpoint"
+   },
+   "unsupported_reasons": {
+    "secondary_dominant_outside_A": 1080,
+    "tritone_substitution_outside_A": 180
+   }
+  },
+  "setup": {
+   "L_A": 602,
+   "L_B": 1476,
+   "chords_A": [
+    "I",
+    "IV",
+    "V",
+    "V7",
+    "ii",
+    "ii7",
+    "vi",
+    "vii°"
+   ],
+   "chords_B": [
+    "A7",
+    "Am7",
+    "Bm7b5",
+    "C7",
+    "Cmaj7",
+    "D7",
+    "Db7",
+    "Dm7",
+    "E7",
+    "Fmaj7",
+    "G7"
+   ],
+   "coverage_before": 0.20930232558139536,
+   "n_max": 3,
+   "n_states_A": 22,
+   "n_states_B": 60,
+   "targets_phi_LA": 242,
+   "window": [
+    62,
+    71
+   ]
+  }
+ },
+ "seconds_total": 762.3
+}

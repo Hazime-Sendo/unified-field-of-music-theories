@@ -1,0 +1,2314 @@
+{
+ "S3_finite_sweep": {
+  "cases_needing_third_key_component": 0,
+  "cases_with_nonempty_K": 6400,
+  "plan_A_differs_from_plan_B": 4608,
+  "plan_A_equals_plan_B": 1792
+ },
+ "S4_finite_sweep": {
+  "D_star_equals_Bprime": 305252,
+  "D_star_greater_than_Bprime": 16588,
+  "R_empty": 175824,
+  "by_region_[equal,strict]": {
+   "A": [
+    260064,
+    0
+   ],
+   "B": [
+    40344,
+    14166
+   ],
+   "C": [
+    4844,
+    2422
+   ]
+  },
+  "cases": 497664,
+  "domain": "len 3, pitch 0..11, L=0, U 0..23, nu 0..11",
+  "feasible_R_nonempty": 321840,
+  "matches_gate1": {
+   "equality": true,
+   "feasible": true,
+   "infeasible": true,
+   "strict": true
+  },
+  "scope_note": "finite check only; U1 (closed form of D*) and U2 (general equality at B'>=1) remain unproved",
+  "violations_of_D_star_ge_Bprime": 0
+ },
+ "baselines": {
+  "baseline_files_opened_read_only": true,
+  "gate1_results_json_sha256": "c96f3354191b3e9afb974d1145b7c3764da67400e210250d774527df10c1920f",
+  "gate1_zip_sha256_pinned": "7aa8ae66501cffae9897bb7ddd178da2df825143fba55d68b200f587eac1722f",
+  "phaseB_results_json_sha256": "db2fdba2dfe16c8f5230027f5107563e863984ff828766a259e5815c1e2c5bf9",
+  "phaseB_zip_sha256": "6d76926bf1a5f8ac1926f723b439447f2d564f7fc84f659607bba001253eea2d"
+ },
+ "cases": {
+  "composition_counterexample_I127_twice": {
+   "convention": "A",
+   "input": [
+    60,
+    64,
+    67
+   ],
+   "map_detail": {},
+   "map_reason": null,
+   "map_status": "Evaluated",
+   "output": [
+    60,
+    64,
+    67
+   ],
+   "profile": {
+    "abs_interval": {
+     "basis": "observed",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "basis": "observed",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "length_order": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "basis": "observed",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "range": {
+     "reason": "MISSING_WINDOW",
+     "result": null,
+     "status": "Undefined"
+    },
+    "rhythm": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    }
+   },
+   "residual": [
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "MISSING_WINDOW",
+     "kind": "undefined",
+     "position": null,
+     "property": "range"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ],
+   "transformation": {
+    "name": "compose",
+    "steps": [
+     {
+      "c": 127,
+      "name": "invert"
+     },
+     {
+      "c": 127,
+      "name": "invert"
+     }
+    ]
+   }
+  },
+  "in_domain_fit_window_planA": {
+   "convention": "A",
+   "input": [
+    60,
+    64,
+    67,
+    72
+   ],
+   "map_detail": {
+    "k": -11
+   },
+   "map_reason": null,
+   "map_status": "Evaluated",
+   "output": [
+    49,
+    53,
+    56,
+    61
+   ],
+   "profile": {
+    "abs_interval": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "length_order": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "basis": "guarantee",
+     "detail": {
+      "positions": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "range": {
+     "basis": "guarantee",
+     "detail": {
+      "window": [
+       40,
+       70
+      ]
+     },
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "rhythm": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    }
+   },
+   "residual": [
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 0,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 1,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 2,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 3,
+     "property": "pitch_class"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ],
+   "transformation": {
+    "L": 40,
+    "U": 70,
+    "name": "fit_window_transpose",
+    "plan": "A"
+   }
+  },
+  "in_domain_fit_window_planB": {
+   "convention": "A",
+   "input": [
+    60,
+    64,
+    67,
+    72
+   ],
+   "map_detail": {
+    "k": -2
+   },
+   "map_reason": null,
+   "map_status": "Evaluated",
+   "output": [
+    58,
+    62,
+    65,
+    70
+   ],
+   "profile": {
+    "abs_interval": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "length_order": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "basis": "guarantee",
+     "detail": {
+      "positions": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "range": {
+     "basis": "guarantee",
+     "detail": {
+      "window": [
+       40,
+       70
+      ]
+     },
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "rhythm": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    }
+   },
+   "residual": [
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 0,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 1,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 2,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 3,
+     "property": "pitch_class"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ],
+   "transformation": {
+    "L": 40,
+    "U": 70,
+    "name": "fit_window_transpose",
+    "plan": "B"
+   }
+  },
+  "in_domain_transpose7_window_violation": {
+   "convention": "A",
+   "input": [
+    60,
+    64,
+    67,
+    72
+   ],
+   "map_detail": {},
+   "map_reason": null,
+   "map_status": "Evaluated",
+   "output": [
+    67,
+    71,
+    74,
+    79
+   ],
+   "profile": {
+    "abs_interval": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "length_order": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "basis": "guarantee",
+     "detail": {
+      "positions": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "range": {
+     "basis": "observed",
+     "detail": {
+      "violations": [
+       3
+      ],
+      "window": [
+       60,
+       76
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "rhythm": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    }
+   },
+   "residual": [
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 0,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 1,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 2,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 3,
+     "property": "pitch_class"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "out_of_window",
+     "kind": "changed",
+     "position": 3,
+     "property": "range"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ],
+   "transformation": {
+    "k": 7,
+    "name": "transpose"
+   }
+  },
+  "octave_realize_strict_example": {
+   "convention": "A",
+   "input": [
+    0,
+    6,
+    0
+   ],
+   "map_detail": {
+    "b_prime": 1,
+    "d_star": 2,
+    "m": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "map_reason": null,
+   "map_status": "Evaluated",
+   "output": [
+    6,
+    0,
+    6
+   ],
+   "profile": {
+    "abs_interval": {
+     "basis": "observed",
+     "detail": {
+      "positions": [
+       0,
+       1
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "basis": "observed",
+     "detail": {
+      "positions": [
+       0,
+       1
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "length_order": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "basis": "guarantee",
+     "detail": {
+      "positions": [
+       0,
+       1,
+       2
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "range": {
+     "basis": "guarantee",
+     "detail": {
+      "window": [
+       0,
+       6
+      ]
+     },
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "rhythm": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    }
+   },
+   "residual": [
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 0,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 1,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 2,
+     "property": "pitch_class"
+    },
+    {
+     "code": "interval_changed",
+     "kind": "changed",
+     "position": 0,
+     "property": "abs_interval"
+    },
+    {
+     "code": "interval_changed",
+     "kind": "changed",
+     "position": 1,
+     "property": "abs_interval"
+    },
+    {
+     "code": "contour_changed",
+     "kind": "changed",
+     "position": 0,
+     "property": "contour"
+    },
+    {
+     "code": "contour_changed",
+     "kind": "changed",
+     "position": 1,
+     "property": "contour"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ],
+   "transformation": {
+    "L": 0,
+    "U": 6,
+    "name": "octave_realize",
+    "nu": 6
+   }
+  },
+  "out_of_domain_K_feasible_empty": {
+   "convention": "A",
+   "input": [
+    0,
+    40
+   ],
+   "map_detail": {
+    "K_feasible": "empty",
+    "U-L": 10,
+    "span": 40
+   },
+   "map_reason": "TRANSFORM_NOT_APPLICABLE",
+   "map_status": "OutOfDomain",
+   "output": null,
+   "profile": {
+    "abs_interval": {
+     "detail": {
+      "K_feasible": "empty",
+      "U-L": 10,
+      "span": 40
+     },
+     "reason": "TRANSFORM_NOT_APPLICABLE",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "detail": {
+      "K_feasible": "empty",
+      "U-L": 10,
+      "span": 40
+     },
+     "reason": "TRANSFORM_NOT_APPLICABLE",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "detail": {
+      "K_feasible": "empty",
+      "U-L": 10,
+      "span": 40
+     },
+     "reason": "TRANSFORM_NOT_APPLICABLE",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "length_order": {
+     "detail": {
+      "K_feasible": "empty",
+      "U-L": 10,
+      "span": 40
+     },
+     "reason": "TRANSFORM_NOT_APPLICABLE",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "detail": {
+      "K_feasible": "empty",
+      "U-L": 10,
+      "span": 40
+     },
+     "reason": "TRANSFORM_NOT_APPLICABLE",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "range": {
+     "detail": {
+      "K_feasible": "empty",
+      "U-L": 10,
+      "span": 40
+     },
+     "reason": "TRANSFORM_NOT_APPLICABLE",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "rhythm": {
+     "detail": {
+      "K_feasible": "empty",
+      "U-L": 10,
+      "span": 40
+     },
+     "reason": "TRANSFORM_NOT_APPLICABLE",
+     "result": null,
+     "status": "OutOfDomain"
+    }
+   },
+   "residual": [
+    {
+     "code": "TRANSFORM_NOT_APPLICABLE",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "pitch_class"
+    },
+    {
+     "code": "TRANSFORM_NOT_APPLICABLE",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "abs_interval"
+    },
+    {
+     "code": "TRANSFORM_NOT_APPLICABLE",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "interval_class"
+    },
+    {
+     "code": "TRANSFORM_NOT_APPLICABLE",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "contour"
+    },
+    {
+     "code": "TRANSFORM_NOT_APPLICABLE",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "rhythm"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "TRANSFORM_NOT_APPLICABLE",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "range"
+    },
+    {
+     "code": "TRANSFORM_NOT_APPLICABLE",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "length_order"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ],
+   "transformation": {
+    "L": 0,
+    "U": 10,
+    "name": "fit_window_transpose",
+    "plan": "A"
+   }
+  },
+  "out_of_domain_R_empty": {
+   "convention": "A",
+   "input": [
+    0,
+    6,
+    0
+   ],
+   "map_detail": {
+    "R": "empty"
+   },
+   "map_reason": "NO_FEASIBLE_REALIZATION",
+   "map_status": "OutOfDomain",
+   "output": null,
+   "profile": {
+    "abs_interval": {
+     "detail": {
+      "R": "empty"
+     },
+     "reason": "NO_FEASIBLE_REALIZATION",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "detail": {
+      "R": "empty"
+     },
+     "reason": "NO_FEASIBLE_REALIZATION",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "detail": {
+      "R": "empty"
+     },
+     "reason": "NO_FEASIBLE_REALIZATION",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "length_order": {
+     "detail": {
+      "R": "empty"
+     },
+     "reason": "NO_FEASIBLE_REALIZATION",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "detail": {
+      "R": "empty"
+     },
+     "reason": "NO_FEASIBLE_REALIZATION",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "range": {
+     "detail": {
+      "R": "empty"
+     },
+     "reason": "NO_FEASIBLE_REALIZATION",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "rhythm": {
+     "detail": {
+      "R": "empty"
+     },
+     "reason": "NO_FEASIBLE_REALIZATION",
+     "result": null,
+     "status": "OutOfDomain"
+    }
+   },
+   "residual": [
+    {
+     "code": "NO_FEASIBLE_REALIZATION",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "pitch_class"
+    },
+    {
+     "code": "NO_FEASIBLE_REALIZATION",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "abs_interval"
+    },
+    {
+     "code": "NO_FEASIBLE_REALIZATION",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "interval_class"
+    },
+    {
+     "code": "NO_FEASIBLE_REALIZATION",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "contour"
+    },
+    {
+     "code": "NO_FEASIBLE_REALIZATION",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "rhythm"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "NO_FEASIBLE_REALIZATION",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "range"
+    },
+    {
+     "code": "NO_FEASIBLE_REALIZATION",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "length_order"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ],
+   "transformation": {
+    "L": 7,
+    "U": 8,
+    "name": "octave_realize",
+    "nu": 0
+   }
+  },
+  "out_of_domain_polyphonic": {
+   "profile": {
+    "abs_interval": {
+     "reason": "POLYPHONIC_INPUT",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "reason": "POLYPHONIC_INPUT",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "reason": "POLYPHONIC_INPUT",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "length_order": {
+     "reason": "POLYPHONIC_INPUT",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "reason": "POLYPHONIC_INPUT",
+     "result": null,
+     "status": "OutOfDomain"
+    },
+    "range": {
+     "reason": "MISSING_WINDOW",
+     "result": null,
+     "status": "Undefined"
+    },
+    "rhythm": {
+     "reason": "POLYPHONIC_INPUT",
+     "result": null,
+     "status": "OutOfDomain"
+    }
+   },
+   "residual": [
+    {
+     "code": "POLYPHONIC_INPUT",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "pitch_class"
+    },
+    {
+     "code": "POLYPHONIC_INPUT",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "abs_interval"
+    },
+    {
+     "code": "POLYPHONIC_INPUT",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "interval_class"
+    },
+    {
+     "code": "POLYPHONIC_INPUT",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "contour"
+    },
+    {
+     "code": "POLYPHONIC_INPUT",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "rhythm"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "MISSING_WINDOW",
+     "kind": "undefined",
+     "position": null,
+     "property": "range"
+    },
+    {
+     "code": "POLYPHONIC_INPUT",
+     "kind": "out_of_domain",
+     "position": null,
+     "property": "length_order"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ]
+  },
+  "phaseB_example_01_transpose2": {
+   "convention": "A",
+   "input": [
+    60,
+    64,
+    67,
+    64,
+    65,
+    69,
+    67,
+    65,
+    64,
+    67,
+    64,
+    62,
+    62,
+    67,
+    65,
+    62,
+    64,
+    67,
+    72,
+    67,
+    69,
+    69,
+    65,
+    69,
+    67,
+    65,
+    64,
+    62,
+    60
+   ],
+   "map_detail": {},
+   "map_reason": null,
+   "map_status": "Evaluated",
+   "output": [
+    62,
+    66,
+    69,
+    66,
+    67,
+    71,
+    69,
+    67,
+    66,
+    69,
+    66,
+    64,
+    64,
+    69,
+    67,
+    64,
+    66,
+    69,
+    74,
+    69,
+    71,
+    71,
+    67,
+    71,
+    69,
+    67,
+    66,
+    64,
+    62
+   ],
+   "profile": {
+    "abs_interval": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "length_order": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "basis": "guarantee",
+     "detail": {
+      "positions": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "range": {
+     "basis": "observed",
+     "detail": {
+      "window": [
+       40,
+       90
+      ]
+     },
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "rhythm": {
+     "basis": "guarantee",
+     "result": "Preserved",
+     "status": "Evaluated"
+    }
+   },
+   "residual": [
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 0,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 1,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 2,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 3,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 4,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 5,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 6,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 7,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 8,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 9,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 10,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 11,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 12,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 13,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 14,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 15,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 16,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 17,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 18,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 19,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 20,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 21,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 22,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 23,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 24,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 25,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 26,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 27,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 28,
+     "property": "pitch_class"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ],
+   "transformation": {
+    "k": 2,
+    "name": "transpose"
+   }
+  },
+  "undefined_missing_window": {
+   "profile": {
+    "abs_interval": {
+     "basis": "observed",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "audibility": {
+     "detail": {
+      "note": "requires a listening experiment; no claim is made"
+     },
+     "reason": "EXPERIMENT_REQUIRED",
+     "result": null,
+     "status": "NotEvaluated"
+    },
+    "contour": {
+     "basis": "observed",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "harmonic_function": {
+     "detail": {
+      "note": "harmonic-function equivalence is not specified (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "interval_class": {
+     "basis": "observed",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "length_order": {
+     "basis": "observed",
+     "result": "Preserved",
+     "status": "Evaluated"
+    },
+    "meter": {
+     "detail": {
+      "note": "beat position needs a meter/bar-line definition (open issue)"
+     },
+     "reason": "SPEC_UNDEFINED",
+     "result": null,
+     "status": "Unsupported"
+    },
+    "pitch_class": {
+     "basis": "observed",
+     "detail": {
+      "positions": [
+       0,
+       1
+      ]
+     },
+     "result": "Changed",
+     "status": "Evaluated"
+    },
+    "range": {
+     "reason": "MISSING_WINDOW",
+     "result": null,
+     "status": "Undefined"
+    },
+    "rhythm": {
+     "basis": "observed",
+     "result": "Preserved",
+     "status": "Evaluated"
+    }
+   },
+   "residual": [
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 0,
+     "property": "pitch_class"
+    },
+    {
+     "code": "pitch_class_changed",
+     "kind": "changed",
+     "position": 1,
+     "property": "pitch_class"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "meter"
+    },
+    {
+     "code": "SPEC_UNDEFINED",
+     "kind": "unsupported",
+     "position": null,
+     "property": "harmonic_function"
+    },
+    {
+     "code": "MISSING_WINDOW",
+     "kind": "undefined",
+     "position": null,
+     "property": "range"
+    },
+    {
+     "code": "EXPERIMENT_REQUIRED",
+     "kind": "not_evaluated",
+     "position": null,
+     "property": "audibility"
+    }
+   ]
+  }
+ },
+ "guarantee_sweep": {
+  "applications_checked": 14522,
+  "guaranteed_verdicts_confirmed": 74654,
+  "seed": 20261121,
+  "violations": 0
+ },
+ "kind_of_run": "author self-check (same environment); NOT independent verification",
+ "module": "ufmt_lw003_gate2",
+ "phaseB_exchange": {
+  "comparisons": {
+   "('round_trip', 'agree', 'Preserved')": 16,
+   "('round_trip', 'overlap', None)": 2,
+   "('triangle', 'agree', 'Preserved')": 8,
+   "('triangle', 'overlap', None)": 1
+  },
+  "maps": {
+   "('f_AB', 'Defined', 'Evaluated')": 9,
+   "('f_BA', 'Defined', 'Evaluated')": 15,
+   "('f_BA', 'Unsupported', 'Unsupported')": 9
+  },
+  "records": {
+   "comparisons": [
+    {
+     "equivalence": "strict_A",
+     "input": "I@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "I@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "strict_A",
+     "input": "ii@C major",
+     "note": "set-valued partial agreement; not representable in the two-valued profile (Gate 1 4.5)",
+     "phaseb_state": "overlap",
+     "profile_view": null,
+     "relation": "overlap",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "ii@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "strict_A",
+     "input": "iii@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "iii@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "strict_A",
+     "input": "IV@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "IV@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "strict_A",
+     "input": "V@C major",
+     "note": "set-valued partial agreement; not representable in the two-valued profile (Gate 1 4.5)",
+     "phaseb_state": "overlap",
+     "profile_view": null,
+     "relation": "overlap",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "V@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "strict_A",
+     "input": "vi@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "vi@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "strict_A",
+     "input": "vii°@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "vii°@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "strict_A",
+     "input": "V7@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "V7@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "strict_A",
+     "input": "ii7@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "degree_A",
+     "input": "ii7@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "round_trip"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "I@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "triangle"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "ii@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "triangle"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "iii@C major",
+     "note": "set-valued partial agreement; not representable in the two-valued profile (Gate 1 4.5)",
+     "phaseb_state": "overlap",
+     "profile_view": null,
+     "relation": "overlap",
+     "table": "triangle"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "IV@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "triangle"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "V@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "triangle"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "vi@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "triangle"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "vii°@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "triangle"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "V7@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "triangle"
+    },
+    {
+     "equivalence": "label_F",
+     "input": "ii7@C major",
+     "phaseb_state": "agree",
+     "profile_view": {
+      "result": "Preserved",
+      "status": "Evaluated"
+     },
+     "relation": "agree",
+     "table": "triangle"
+    }
+   ],
+   "maps": [
+    {
+     "input": "I@C major",
+     "n_candidates": 3,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "ii@C major",
+     "n_candidates": 2,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "iii@C major",
+     "n_candidates": 2,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "IV@C major",
+     "n_candidates": 2,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "V@C major",
+     "n_candidates": 2,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "vi@C major",
+     "n_candidates": 2,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "vii°@C major",
+     "n_candidates": 2,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "V7@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "ii7@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_AB"
+    },
+    {
+     "input": "C6@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "C7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "secondary_dominant_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "C@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Cmaj7@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Db7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "tritone_substitution_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "D7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "secondary_dominant_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "Dm@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Dm7@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "E7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "secondary_dominant_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "Em@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Em7@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Fm7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "modal_interchange_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "F@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Fmaj7@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "G7@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "G@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Abmaj7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "modal_interchange_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "A7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "secondary_dominant_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "Am@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Am7@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Bb7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "modal_interchange_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "B7@C major",
+     "n_candidates": 0,
+     "phaseb_reason_text": "secondary_dominant_outside_A",
+     "phaseb_status": "Unsupported",
+     "reason": "METHOD_UNDEFINED",
+     "status": "Unsupported",
+     "table": "f_BA"
+    },
+    {
+     "input": "Bdim@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    },
+    {
+     "input": "Bm7b5@C major",
+     "n_candidates": 1,
+     "phaseb_status": "Defined",
+     "reason": null,
+     "status": "Evaluated",
+     "table": "f_BA"
+    }
+   ]
+  }
+ },
+ "version": "0.1.0-candidate01"
+}

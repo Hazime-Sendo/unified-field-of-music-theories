@@ -1,0 +1,38 @@
+{
+ "L_A": 2727,
+ "L_B": 1138,
+ "_run": {
+  "finished_epoch": 1796080871.7,
+  "python": "3.13.18",
+  "seconds": 0.26,
+  "started_epoch": 1796080871.5,
+  "unit": "direction"
+ },
+ "by_class": {
+  "NONE": 4,
+  "R4": 182,
+  "R6": 952
+ },
+ "note": "same direction asymmetry as D001: Unsupported (secondary dominant / tritone substitution) is not used as a resource",
+ "stats": {
+  "n0": 2727,
+  "n1": 2727,
+  "n_accept": 0,
+  "n_candidate": 0,
+  "n_defer": 952,
+  "n_lost": 0,
+  "n_new": 0,
+  "n_pdefer": 0,
+  "n_rawviol": 0,
+  "n_reject": 0,
+  "n_repaired": 182,
+  "n_res": 1134,
+  "n_res_by_class": {
+   "R4": 182,
+   "R6": 952
+  },
+  "n_scan": 1,
+  "n_viol": 0,
+  "stopped": "fixpoint"
+ }
+}

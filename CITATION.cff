@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. (Candidate: no DOI or repository URL has been issued yet.)"
+title: "Unified Field of Music Theories (UFMT) — Reproducibility Package"
+version: 1.0.0
+type: software
+authors:
+  - family-names: Sendo
+    given-names: Hazime
+    affiliation: "Independent Researcher, Japan"
+    orcid: "https://orcid.org/0009-0007-3285-0308"
+keywords:
+  - Unified Field of Music Theories
+  - Mathematical Music Theory
+  - Musical Grammar
+  - Partial Maps
+  - Property Preservation
+  - Translation Residuals
+  - Residual-Driven Grammar Dynamics
+  - Grammar Extension
+  - Formal Languages
+  - Computational Reproducibility
+license: MIT

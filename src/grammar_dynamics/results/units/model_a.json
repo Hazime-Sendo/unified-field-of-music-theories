@@ -1,0 +1,116 @@
+{
+ "A": {
+  "L_after": [
+   [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   [
+    "a",
+    "d"
+   ],
+   [
+    "a",
+    "d",
+    "e"
+   ]
+  ],
+  "L_before": [
+   [
+    "a",
+    "d"
+   ],
+   [
+    "a",
+    "d",
+    "e"
+   ]
+  ],
+  "stats": {
+   "n0": 2,
+   "n1": 4,
+   "n_accept": 1,
+   "n_candidate": 1,
+   "n_defer": 0,
+   "n_lost": 0,
+   "n_new": 2,
+   "n_pdefer": 0,
+   "n_rawviol": 0,
+   "n_reject": 0,
+   "n_repaired": 0,
+   "n_res": 1,
+   "n_res_by_class": {
+    "R1": 1
+   },
+   "n_scan": 2,
+   "n_viol": 0,
+   "stopped": "fixpoint"
+  }
+ },
+ "A2_two_blocks_needed": {
+  "B1_S": {
+   "accepted": 5,
+   "new": 5,
+   "target_reached": false
+  },
+  "B1_U": {
+   "accepted": true,
+   "blocks": 2,
+   "evals": 16,
+   "target_reached": true
+  },
+  "RGD": {
+   "accepted": 1,
+   "candidates_evaluated": 1,
+   "new": 1,
+   "target_reached": true
+  },
+  "single_block_candidates_with_new_path": [
+   [
+    [
+     "a",
+     "a"
+    ]
+   ],
+   [
+    [
+     "a",
+     "c"
+    ]
+   ],
+   [
+    [
+     "d",
+     "c"
+    ]
+   ],
+   [
+    [
+     "d",
+     "d"
+    ]
+   ]
+  ],
+  "target_path": [
+   "a",
+   "b",
+   "c"
+  ]
+ },
+ "_run": {
+  "finished_epoch": 1796080217.8,
+  "python": "3.13.18",
+  "seconds": 0.01,
+  "started_epoch": 1796080217.8,
+  "unit": "model_a"
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "A_LW002_recheck": {
+  "(A) int=x^-1y satisfies axiom I (violations)": 0,
+  "(B) int(x,y)=g with g.y=x equals (A) on all 36 pairs": true,
+  "(C) equals (A)^-1 pointwise: int_C(x,y) = int_A(x,y)^-1": true,
+  "(C) int(x,y)=g with g.x=y: axiom I violations (expected >0)": true,
+  "(C) satisfies the reversed-order axiom int(s,t)int(r,s)=int(r,t)": 0,
+  "Burnside #T-orbits = (1/12) sum 2^gcd(n,12)": 352,
+  "Burnside #T/I-orbits": 224,
+  "LW-002 file hashes match SHA256SUMS.txt": {
+   "README.md": true,
+   "lw002_stage1_check.py": true,
+   "lw002_stage1_results.json": true
+  },
+  "LW-002 rerun JSON identical to shipped results JSON": true,
+  "LW-002 script exit code (0 = no failures)": 0,
+  "T-free orbits = free/12": 335,
+  "T-non-free orbits = 352-335": 17,
+  "Theorem B equivalence checked on (G,H,phi,S) cases": 458,
+  "Theorem B equivalence violations": 0,
+  "inclusion-exclusion T-free points": 4020,
+  "results file agrees with the independent derivation": [
+   352,
+   224,
+   4020,
+   335,
+   17
+  ]
+ },
+ "B1_S1": {
+  "S1 Delta(T_k P)=Delta(P): melodies (len1-4, pitch 0..5) x k in -7..7": true,
+  "T_j T_k = T_{j+k}, T_0 = id, T_k injective in k (box)": true,
+  "absolute T_k vs pc-level: T_k and T_{k+12} give same pcs but different melodies": true,
+  "converse: same Delta => related by a unique T_k (all groups in the box)": true,
+  "counterexample": {
+   "Delta": [
+    [
+     4
+    ],
+    [
+     16
+    ]
+   ],
+   "P": [
+    60,
+    64
+   ],
+   "Q": [
+    60,
+    76
+   ],
+   "pc": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4
+    ]
+   ]
+  },
+  "pc sequence determines Delta mod 12": true,
+  "pitch-class sequence does NOT determine absolute intervals: #pairs (len2, pitch 0..23)": true
+ },
+ "B2_S2": {
+  "S2 cases (L,U in 0..7, melodies len1-3, pitch 0..7)": 37376,
+  "feasible <=> span <= U-L (violations)": 0,
+  "feasible set == [L-pmin, U-pmax] exactly (violations)": 0,
+  "real endpoints: span<=U-L is NOT sufficient (L=1/2,U=3/2, P=(0,1)): span, width, feasible k": [
+   1,
+   1,
+   []
+  ],
+  "residues mod 12 reachable = min(12,U-L-s+1) (violations)": 0
+ },
+ "B3_S3": {
+  "S3 feasible cases checked": 35648,
+  "violations by claim (all must be absent)": {}
+ },
+ "B4_S4": {
+  "DP min-distortion vs brute force (cases)": 25920,
+  "DP vs brute force mismatches": 0,
+  "Delta preserved <=> m constant (violations)": 0,
+  "S4 optimisation cases (len3, pitch 0..11, L=0, U 0..23, n 0..11)": 497664,
+  "cases where per-note octave change keeps ic and pc but CHANGES contour": true,
+  "if U-L>=11 every melody has a pc-preserving in-range realization": true,
+  "interval change formula Delta'_i-Delta_i = 12(m_{i+1}-m_i); ic sequence kept (violations)": 0,
+  "lower-bound tightness (information, not a claim)": {
+   "bound strict (D*>bound)": 16588,
+   "bound tight": 305252,
+   "infeasible(some pc has no representative)": 175824
+  },
+  "violations (must be empty)": {}
+ },
+ "C_profile": {
+  "Changed at both steps yet composite Preserved occurs (profile is NOT determined by step profiles)": true,
+  "Preserved at both steps => Preserved for composite (violations; equality-type properties)": 0,
+  "counterexample: I_127 twice on (60,64,67): contour step1/step2/composite": [
+   false,
+   false,
+   true
+  ],
+  "edge: constant melodies make I_c 'Preserved' for abs_interval/contour (status depends on the input pair)": true,
+  "path example: T7 after fold / fold after T7 (window [60,71])": [
+   [
+    67,
+    71,
+    74,
+    67
+   ],
+   [
+    67,
+    71,
+    62,
+    67
+   ]
+  ],
+  "same endpoints compared: exact -> differ ; pc-sequence -> agree ; Delta -> differ": [
+   false,
+   true,
+   false
+  ],
+  "seeded random check (3000 melodies, seed=20261121) of the property table for T_k and I_c; violations": {}
+ },
+ "D_harmony_toy": {
+  "forgetting the key: #(key,degree) readings per pc-set -> #sets": {
+   "0": 4060,
+   "1": 12,
+   "3": 24
+  },
+  "interpretation never empty-then-unique-forced: max readings in one key": 1,
+  "key-relative interpretation is transposition-INVARIANT: I(S+n,K+n)=I(S,K) (all 4096 x 12 x 12)": true,
+  "scope": "toy major-key diatonic-triad model for checking the SET-VALUED / key-forgetting design; NOT a UFMT harmony rule"
+ },
+ "_summary": {
+  "failures": [],
+  "n_failures": 0,
+  "note": "finite exhaustive and seeded random checks only; hand proofs are in the document; Lewin original not consulted",
+  "python": "3.13.18",
+  "seed": 20261121
+ }
+}

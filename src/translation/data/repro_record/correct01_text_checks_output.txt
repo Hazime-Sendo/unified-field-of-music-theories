@@ -1,0 +1,18 @@
+PASS [S3] 鍵は全順序（ケース 6400）
+PASS [S3] (J2,|k|) だけで同点になる例は 0 件（第3成分は使われない）: 0 件
+PASS [S4] 補題S4-0（R≠∅ の同値条件）が全ケースで一致
+PASS [S4] 可行 321840 == 321840
+PASS [S4] 不可能 175824 == 175824
+PASS [S4] 等号 305252 == 305252
+PASS [S4] 狭義 16588 == 16588
+PASS [TEXT] 本文に 321840 がある
+PASS [TEXT] 本文に 305252 がある
+PASS [TEXT] 本文に 16588 がある
+PASS [TEXT] 本文に Undefined がある
+PASS [TEXT] 本文に Unsupported がある
+PASS [TEXT] 本文に OutOfDomain がある
+PASS [TEXT] 本文に NotEvaluated がある
+PASS [TEXT] 本文に K_feasible がある
+PASS [TEXT] 本文に lexmin がある
+PASS [TEXT] 旧記号 n̂ が本文に旧記号として残っていない（注記のみ）
+ALL PASS

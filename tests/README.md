@@ -1,0 +1,1 @@
+Tests live next to the code: `src/grammar_dynamics/tests/` (51 tests + mutation check; run `bash src/grammar_dynamics/run_all.sh`) and `src/translation/scripts/test_repro_driver.py`, `src/translation/scripts/gate2/` (24 Gate-2 tests, run by the driver).

@@ -1,0 +1,527 @@
+{
+ "T1_theoremA_Aprime": {
+  "TheoremA_cases_per_group[total,no_injection]": {
+   "S3": [
+    40,
+    39
+   ],
+   "Z2": [
+    15,
+    6
+   ],
+   "Z2xZ2": [
+    55,
+    49
+   ],
+   "Z3": [
+    11,
+    6
+   ],
+   "Z4": [
+    19,
+    15
+   ],
+   "Z5": [
+    8,
+    6
+   ],
+   "Z6": [
+    23,
+    22
+   ]
+  },
+  "cases_checked(G,K,Y)": 732,
+  "mismatches_vs_prediction(#equiv=#{y:K<=Stab y}, #inj=#{y:Stab y=K})": 0,
+  "no_injection_examples(torsor->Y has no equivariant injection)": {
+   "S3": [
+    {
+     "Y_components_G/H_orders_of_H": [
+      2
+     ],
+     "|Y|": 3
+    },
+    {
+     "Y_components_G/H_orders_of_H": [
+      2
+     ],
+     "|Y|": 3
+    }
+   ],
+   "Z2": [
+    {
+     "Y_components_G/H_orders_of_H": [
+      2
+     ],
+     "|Y|": 1
+    },
+    {
+     "Y_components_G/H_orders_of_H": [
+      2,
+      2
+     ],
+     "|Y|": 2
+    }
+   ],
+   "Z2xZ2": [
+    {
+     "Y_components_G/H_orders_of_H": [
+      2
+     ],
+     "|Y|": 2
+    },
+    {
+     "Y_components_G/H_orders_of_H": [
+      2
+     ],
+     "|Y|": 2
+    }
+   ],
+   "Z3": [
+    {
+     "Y_components_G/H_orders_of_H": [
+      3
+     ],
+     "|Y|": 1
+    },
+    {
+     "Y_components_G/H_orders_of_H": [
+      3,
+      3
+     ],
+     "|Y|": 2
+    }
+   ],
+   "Z4": [
+    {
+     "Y_components_G/H_orders_of_H": [
+      2
+     ],
+     "|Y|": 2
+    },
+    {
+     "Y_components_G/H_orders_of_H": [
+      4
+     ],
+     "|Y|": 1
+    }
+   ],
+   "Z5": [
+    {
+     "Y_components_G/H_orders_of_H": [
+      5
+     ],
+     "|Y|": 1
+    },
+    {
+     "Y_components_G/H_orders_of_H": [
+      5,
+      5
+     ],
+     "|Y|": 2
+    }
+   ],
+   "Z6": [
+    {
+     "Y_components_G/H_orders_of_H": [
+      2
+     ],
+     "|Y|": 3
+    },
+    {
+     "Y_components_G/H_orders_of_H": [
+      3
+     ],
+     "|Y|": 2
+    }
+   ]
+  },
+  "scope": "G in {Z2,Z3,Z4,Z5,Z6,Z2xZ2,S3}; every G-set with |Y|<=6 (as sums of G/H); exhaustive backtracking over ALL maps"
+ },
+ "T2_theoremB_homomorphism": {
+  "cases_checked(G,H,phi,Y)": 2878,
+  "cases_with_no_injective_equivariant_map": 2511,
+  "mismatches(#equiv=|Y|, #inj=#{y: phi^-1(Stab y)=1})": 0
+ },
+ "T3_GIS_torsor": {
+  "S3 int(x,y)=x^-1 y  -> (axiom1 viol, reversed-axiom viol, axiom2 viol)": [
+   0,
+   108,
+   0
+  ],
+  "S3 int(x,y)=y x^-1  -> (axiom1 viol, reversed-axiom viol, axiom2 viol)": [
+   108,
+   0,
+   0
+  ],
+  "S3: GIS->action->GIS round trip recovers int": true,
+  "S3: s.g := unique t with int(s,t)=g is a RIGHT action": true,
+  "S3: that action is simply transitive": true,
+  "Z12 int=y-x axioms (a1,a1rev,a2 violations)": [
+   0,
+   0,
+   0
+  ]
+ },
+ "T4_pcset_stabilisers": {
+  "#T-free orbits": 335,
+  "#T-non-free orbits": 17,
+  "#T-orbits": 352,
+  "#T/I-free orbits": 127,
+  "#T/I-orbits": 224,
+  "Moebius formula sum mu(k)2^(12/k), k|12 = 2^12-2^6-2^4+2^2": 4020,
+  "T-free points (trivial stabiliser)": 4020,
+  "T-non-free orbit reps (pc list, stab order)": [
+   [
+    [],
+    12
+   ],
+   [
+    [
+     0,
+     6
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     1,
+     6,
+     7
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     4,
+     8
+    ],
+    3
+   ],
+   [
+    [
+     0,
+     2,
+     6,
+     8
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     1,
+     2,
+     6,
+     7,
+     8
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     3,
+     6,
+     9
+    ],
+    4
+   ],
+   [
+    [
+     0,
+     1,
+     3,
+     6,
+     7,
+     9
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     1,
+     4,
+     5,
+     8,
+     9
+    ],
+    3
+   ],
+   [
+    [
+     0,
+     2,
+     3,
+     6,
+     8,
+     9
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     1,
+     2,
+     3,
+     6,
+     7,
+     8,
+     9
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    6
+   ],
+   [
+    [
+     0,
+     1,
+     2,
+     4,
+     6,
+     7,
+     8,
+     10
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     1,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    4
+   ],
+   [
+    [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ],
+    3
+   ],
+   [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    12
+   ]
+  ],
+  "T-stabiliser order -> #sets": {
+   "1": 4020,
+   "2": 54,
+   "3": 12,
+   "4": 6,
+   "6": 2,
+   "12": 2
+  },
+  "T/I-free points": 3048,
+  "T/I-stabiliser order -> #sets": {
+   "1": 3048,
+   "2": 984,
+   "4": 42,
+   "6": 12,
+   "8": 6,
+   "12": 2,
+   "24": 2
+  },
+  "all singletons {x} are T-free (embedding image lies in free points)": true,
+  "for all 4096 y: f_y(x)=T_x y equivariant, injective iff y T-free": true
+ },
+ "T5_TI_PLR": {
+  "P,L,R are involutions": true,
+  "P,L,R each move exactly one tone by 1,1,2 semitones (independent of the table)": [
+   true,
+   true,
+   true
+  ],
+  "PLR acts simply transitively": true,
+  "PLR group is NOT equal to T/I group as a set of permutations of the 24 triads": true,
+  "T/I acts simply transitively (free + transitive)": true,
+  "T/I group is NON-abelian (ordered non-commuting pairs)": true,
+  "a -> c_a (c_a(x0)=a(x0)) is an anti-homomorphism": true,
+  "a -> c_a is also a homomorphism (expected False: group non-abelian)": false,
+  "centralizer of T/I == PLR group (as sets of permutations)": true,
+  "element-order histogram: dihedral(24) / T/I / PLR": [
+   {
+    "1": 1,
+    "2": 13,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "12": 4
+   },
+   {
+    "1": 1,
+    "2": 13,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "12": 4
+   },
+   {
+    "1": 1,
+    "2": 13,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "12": 4
+   }
+  ],
+  "non-commuting pairs (T/I element, PLR element)": 0,
+  "|PLR group|": 24,
+  "|T/I group on 24 triads|": 24,
+  "|T/I ∩ PLR| (centre-like overlap)": 2,
+  "|centralizer of T/I in Sym(24)| (<=24 by base-point argument)": 24
+ },
+ "T6_invariants": {
+  "ICV invariant under all T_n and I_n, all 4096 sets": true,
+  "ICV is NOT a complete T/I invariant: #ICV values shared by >1 T/I-class": 24,
+  "ICV values shared by classes of DIFFERENT cardinality (ICV does not even determine size)": [
+   [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  ],
+  "I_n swaps major/minor quality; T_n preserves it (so 'quality' is T-invariant, not T/I-invariant)": [
+   true,
+   true
+  ],
+  "Z-related (same ICV, same cardinality, different T/I-class) pairs by cardinality": {
+   "0": 0,
+   "1": 0,
+   "4": 1,
+   "5": 3,
+   "6": 15,
+   "7": 3,
+   "8": 1
+  },
+  "cardinality invariant under T,I (trivial)": true,
+  "counterexample: +7 then per-note octave folding (hi=76) changes interval sequence": {
+   "folded": [
+    67,
+    71,
+    74,
+    67
+   ],
+   "ints_folded": [
+    4,
+    3,
+    -7
+   ],
+   "ints_global_shift": [
+    4,
+    3,
+    5
+   ],
+   "ints_orig": [
+    4,
+    3,
+    5
+   ],
+   "melody": [
+    60,
+    64,
+    67,
+    72
+   ],
+   "shifted": [
+    67,
+    71,
+    74,
+    79
+   ]
+  },
+  "example 4-note Z-pair (ICV, T/I-class reps as pc lists)": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    [
+     0,
+     1,
+     4,
+     6
+    ],
+    [
+     0,
+     1,
+     3,
+     7
+    ]
+   ]
+  ],
+  "range lemma: #reachable transposition residues = min(12, W-span+1) (or 0); violations": 0
+ },
+ "_summary": {
+  "failures": [],
+  "n_failures": 0,
+  "note": "finite exhaustive checks only; hand proofs are in the document; Lewin original not consulted"
+ }
+}

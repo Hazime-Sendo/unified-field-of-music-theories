@@ -1,0 +1,6 @@
+[run] metrics
+[metrics] RGD done
+[metrics] B1-U backward (seed 0) done
+[metrics] B1-U greedy (lookahead 2) done
+[metrics] done in 242.93 s
+[run] total 243.0 s

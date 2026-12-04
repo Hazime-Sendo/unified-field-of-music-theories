@@ -1,0 +1,41 @@
+{
+ "note": "Approved counts as stated in the Gate 2 results file and the paper; used for comparison only.",
+ "gate2_tests": {
+  "total": 24
+ },
+ "S3": {
+  "cases": 6400,
+  "plan_A_equals_plan_B": 1792,
+  "plan_A_differs_from_plan_B": 4608
+ },
+ "S4": {
+  "cases": 497664,
+  "feasible": 321840,
+  "infeasible": 175824,
+  "equality": 305252,
+  "strict": 16588,
+  "violations": 0,
+  "by_region_[equal,strict]": {
+   "A": [
+    260064,
+    0
+   ],
+   "B": [
+    40344,
+    14166
+   ],
+   "C": [
+    4844,
+    2422
+   ]
+  }
+ },
+ "guarantee": {
+  "verdicts": 74654,
+  "applications": 14522,
+  "seed": 20261121
+ },
+ "recorded_only": {
+  "independent_rerun_gate2": "the independent auditor's Windows/Python 3.12.14 rerun of Gate 2 (24/24; S3 6400; S4 497664; 74654; JSON semantic match, bytes differ LF/CRLF) - recorded from the audit report, record not held by author"
+ }
+}

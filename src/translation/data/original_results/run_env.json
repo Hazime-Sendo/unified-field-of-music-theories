@@ -1,0 +1,6 @@
+{
+ "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "packages": "standard library only",
+ "note": "author environment (same as Gate 1 correct01); not an independent environment"
+}

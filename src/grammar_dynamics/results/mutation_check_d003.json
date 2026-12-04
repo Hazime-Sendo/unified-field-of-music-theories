@@ -1,0 +1,16 @@
+{
+ "correct": {
+  "label": "correct implementation",
+  "tests": 3,
+  "failures": 0,
+  "errors": 0
+ },
+ "mutant_psi_omitted": {
+  "label": "mutant: psi omitted",
+  "tests": 3,
+  "failures": 2,
+  "errors": 0
+ },
+ "d002_vacuous_branch_passes_under_mutant": true,
+ "detected": true
+}

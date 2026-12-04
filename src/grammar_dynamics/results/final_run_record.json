@@ -1,0 +1,103 @@
+{
+ "environment": {
+  "assumed_compatible_not_tested": [
+   "Python 3.12 on Ubuntu 22.04/24.04 (standard library only)"
+  ],
+  "confirmed_environment": "the environment in which this record was produced",
+  "implementation": "CPython",
+  "os_release_pretty_name": "Ubuntu 24.04.5 LTS",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "python": "3.13.18"
+ },
+ "inherited_sha256": {
+  "inherited/ufmt_lw003_gate2_candidate01.zip": "28d735a4ce1c4c501fb8a1f822ca0b006828477a9db9d57a6307528f6e95416a",
+  "inherited/ufmt_stage1_phaseB.zip": "6d76926bf1a5f8ac1926f723b439447f2d564f7fc84f659607bba001253eea2d"
+ },
+ "src_sha256": {
+  "src/rgd/__init__.py": "768b93f2b8c78c13da28c04f2c4e032c8349530389a7930de0b238b265291482",
+  "src/rgd/d002.py": "df303100cc986076726af37988d984ef35b6ef82e5ad71410166031a5bd34b44",
+  "src/rgd/experiments.py": "95ab66d54573d9dc7877648b32af11e9e515630c5c35f2599bf222256aa7921e",
+  "src/rgd/experiments_d002.py": "9a28e66700e420356e088349ca1e300b820d4036b5ee33f64d473008041de596",
+  "src/rgd/grammar.py": "6b290d1b46d57b11f9576f31aa8743e75a367ff09b8c8ccbb164cc40af66f68b",
+  "src/rgd/loop.py": "135a61d9e5aa2f6cdaf64a9ad36c41bf84c8a02abb6ae5e38575ed6f16b071d4",
+  "src/rgd/lw003_bridge.py": "67b2dfe21c13495e131f985b1f261725eb0fb5e7230c803460f9b3f92d065661",
+  "src/rgd/measure_d003.py": "3a84b61742140cec83f0c0564c2301f3c137ec486ca0116010a6334373552693",
+  "src/rgd/model_a.py": "3568ba98e3d2c403ff0ed5542ee934670047df28ad7c4d3cff9afd84e24a26e0",
+  "src/rgd/model_b.py": "0e3544bfd428d110e4ef4e380c1ef43aea0afbb753d2b3aa9f1493ffe6961e71",
+  "src/rgd/model_c.py": "23194aac2d26ec1fe6dfe705d855bbfa199ae02ec2b4a23288f5651914fc2153",
+  "src/rgd/randgram.py": "5040f5425ab9b4409012e7927f47ce8b95414daef922d14a2a868fb34f23f308",
+  "src/rgd/residual.py": "7478dfefa743f452209233235de478d36219da6e7fd2f661b0c32f53a2e25fa8"
+ },
+ "units": {
+  "compare.json": {
+   "run": {
+    "finished_epoch": 1796080490.6,
+    "python": "3.13.18",
+    "seconds": 254.82,
+    "started_epoch": 1796080235.8,
+    "unit": "compare"
+   },
+   "sha256": "8bfc5f30d9419cf7f661be24ce2121014e1444532e9c533da57d0b779e6303eb"
+  },
+  "direction.json": {
+   "run": {
+    "finished_epoch": 1796080871.7,
+    "python": "3.13.18",
+    "seconds": 0.26,
+    "started_epoch": 1796080871.5,
+    "unit": "direction"
+   },
+   "sha256": "40263966080088d2c486688fba825d7eff824ca8ff6516fd99ba81423f0706f5"
+  },
+  "metrics.json": {
+   "run": {
+    "finished_epoch": 1796081177.8,
+    "python": "3.13.18",
+    "seconds": 242.93,
+    "started_epoch": 1796080934.9,
+    "unit": "metrics"
+   },
+   "sha256": "42147513ca0378f270f43e05ae39a2ff1bf756c3ae66fb459744a17d8071ca9c"
+  },
+  "model_a.json": {
+   "run": {
+    "finished_epoch": 1796080217.8,
+    "python": "3.13.18",
+    "seconds": 0.01,
+    "started_epoch": 1796080217.8,
+    "unit": "model_a"
+   },
+   "sha256": "e1d247f81018985bf0798edcff9638969ea2dc94ff82db5216a9c2dec37e5cf2"
+  },
+  "model_c.json": {
+   "run": {
+    "finished_epoch": 1796080235.8,
+    "python": "3.13.18",
+    "seconds": 17.92,
+    "started_epoch": 1796080217.8,
+    "unit": "model_c"
+   },
+   "sha256": "99d0326cf413f2ea1647018c8357a843e803359c29bcd88bca22e62c553803e0"
+  },
+  "residual_dependence.json": {
+   "run": {
+    "finished_epoch": 1796080810.5,
+    "python": "3.13.18",
+    "seconds": 71.3,
+    "started_epoch": 1796080739.2,
+    "unit": "residual_dependence"
+   },
+   "sha256": "398e525935ffaf50ae483bd5fe1e1ed996a14b9d81ed4175d4645a51f70bc212"
+  },
+  "t6.json": {
+   "run": {
+    "finished_epoch": 1796080871.5,
+    "python": "3.13.18",
+    "seconds": 61.01,
+    "started_epoch": 1796080810.5,
+    "unit": "t6"
+   },
+   "sha256": "0abd4f2133e866616347a9f04ca3ef293dc5a877da53661a82b761022664ef83"
+  }
+ }
+}

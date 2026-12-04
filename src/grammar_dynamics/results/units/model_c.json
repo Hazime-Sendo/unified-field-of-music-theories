@@ -1,0 +1,66 @@
+{
+ "H_non_vacuity": {
+  "1_admissible_candidate_accepted": "see unit_compare / unit_t6 (RGD candidates pass V2 with 0 raw violations)",
+  "2_violating_candidates_presented": {
+   "example_outside_pairs_in_first": 39,
+   "h_aware_pool_size": 108,
+   "h_unaware_pool_size": 108,
+   "unaware_candidates_containing_pairs_outside_Hs": 108
+  },
+  "3_rejected_by_H": {
+   "all_fail_V2": true,
+   "min_rawviol": 28,
+   "tested": 108
+  },
+  "path_constraint_Hp": {
+   "R5_residuals_path_hard": 88,
+   "paths_that_Hp_removes_from_L_B": 338
+  }
+ },
+ "R6_reasons": {
+  "NO_FEASIBLE_REALIZATION": 1359
+ },
+ "_run": {
+  "finished_epoch": 1796080235.8,
+  "python": "3.13.18",
+  "seconds": 17.92,
+  "started_epoch": 1796080217.8,
+  "unit": "model_c"
+ },
+ "gap_kinds": {
+  "path_hard": 88,
+  "step_missing": 1602
+ },
+ "residual_census": {
+  "NONE": 200,
+  "R1": 1080,
+  "R5": 88,
+  "R6": 1359
+ },
+ "setup": {
+  "L_A": 2727,
+  "L_B_H": 1138,
+  "L_B_without_Hp": 1476,
+  "hs_is_vacuous": false,
+  "n_max": 3,
+  "n_states_A": 29,
+  "n_states_B": 100,
+  "n_states_B_in_Hs": 60,
+  "n_states_B_outside_Hs": 40,
+  "note": "numbers are for the new model and are not comparable with D001 N0=1476/N1=11916",
+  "paths_removed_by_Hp": 338,
+  "source_range": [
+   66,
+   80
+  ],
+  "span_max": 7,
+  "target_ground_range": [
+   58,
+   75
+  ],
+  "window": [
+   62,
+   71
+  ]
+ }
+}

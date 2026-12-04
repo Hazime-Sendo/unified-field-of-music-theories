@@ -1,0 +1,82 @@
+{
+ "J1 minimiser non-unique intervals (must be 0)": 0,
+ "LW-002 hashes": {
+  "README.md": true,
+  "lw002_stage1_check.py": true,
+  "lw002_stage1_results.json": true
+ },
+ "LW-002 inheritance [orbits, T/I orbits, T-free points, free orbits, non-free]": [
+  352,
+  224,
+  4020,
+  335,
+  17
+ ],
+ "S1 checks all True": true,
+ "S2 cases": 37376,
+ "S2 violation entries": {
+  "feasible <=> span <= U-L (violations)": 0,
+  "feasible set == [L-pmin, U-pmax] exactly (violations)": 0,
+  "residues mod 12 reachable = min(12,U-L-s+1) (violations)": 0
+ },
+ "S3 feasible cases": 35648,
+ "S3 lexicographic (J2,|k|,k): cases": 35648,
+ "S3 lexicographic: cases with ambiguous output": 0,
+ "S3 violations": {},
+ "S4 bound strict (D* > bound)": 16588,
+ "S4 bound tight": 305252,
+ "S4 breakdown by regime [tight, strict]": {
+  "A: s<=U and uniform residue exists (D*=0, bound 0)": [
+   260064,
+   0
+  ],
+  "B: s<=U and no uniform residue (bound 1)": [
+   40344,
+   14166
+  ],
+  "C: s>U (bound ceil((s-U)/12))": [
+   4844,
+   2422
+  ]
+ },
+ "S4 claim violations (D*=0 <=> uniform; D*>=bound)": 0,
+ "S4 feasible (in-range realisation exists)": 321840,
+ "S4 total cases": 497664,
+ "_env": {
+  "gate1_script_sha256": "dafd7cce3764775b788bdd70d345142479d5ff53be4097fcd0096e0a08c916e1",
+  "kind_of_rerun": "same environment as the original run; NOT an independent rerun",
+  "machine": "x86_64",
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "this_script_sha256": "1379adc8fd9d9004072f0cac31d5945becee5456d85a83f4a717ad5267a49756"
+ },
+ "_summary": {
+  "failures": [],
+  "n_failures": 0
+ },
+ "composition counterexample: contour preserved step1, step2, composite": [
+  false,
+  false,
+  true
+ ],
+ "n_failures in rerun": 0,
+ "original results agree with independent recomputation": true,
+ "original script exit code": 0,
+ "path example fold/transpose": [
+  [
+   67,
+   71,
+   74,
+   67
+  ],
+  [
+   67,
+   71,
+   62,
+   67
+  ]
+ ],
+ "rerun JSON byte-identical to shipped results": true,
+ "sha256 rerun results": "c96f3354191b3e9afb974d1145b7c3764da67400e210250d774527df10c1920f",
+ "sha256 shipped results": "c96f3354191b3e9afb974d1145b7c3764da67400e210250d774527df10c1920f"
+}
