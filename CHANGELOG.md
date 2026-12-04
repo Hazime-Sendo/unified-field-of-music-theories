@@ -1,5 +1,7 @@
 # Changelog
-## 1.0.0 (candidate, unreleased)
+## 1.0.0 (2026-12-04)
+- Publicly released on December 4, 2026; Version DOI: https://doi.org/10.5281/zenodo.24830851; Concept DOI: https://doi.org/10.5281/zenodo.24830850.
+- The entries below record the candidate development history leading to this release; candidate labels refer to historical stages.
 - First-release candidate: integrates the translation-stage verification (LW-003 line) and the residual-driven grammar dynamics code (D003 line, byte-identical to the audited distribution except for the removal of one internal reference file) with the paper sources.
 - Wording-only change in three translation record files: internal role name replaced by "the independent auditor's".
 - Paper clarification: Theorem T6(h) now states the finest-typing / type-measurable hypothesis explicitly (see docs).

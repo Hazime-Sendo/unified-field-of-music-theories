@@ -1,6 +1,20 @@
 # Unified Field of Music Theories (UFMT) — Reproducibility Package
 
-Candidate release 1.0.0 (first-release **candidate**; not yet published).
+## Release status
+
+UFMT v1.0.0 was publicly released on December 4, 2026.
+
+The source code, computational data, and supporting research materials are available through GitHub and archived on Zenodo.
+
+- Version: 1.0.0
+- Version DOI: https://doi.org/10.5281/zenodo.24830851
+- Concept DOI: https://doi.org/10.5281/zenodo.24830850
+- Author: Hazime Sendo
+- ORCID: 0009-0007-3285-0308
+- Code license: MIT
+- Original documentation, figures, and data: CC BY 4.0
+
+The associated research manuscript is not included in this release.
 
 Companion to the paper *Unified Field of Music Theories (UFMT): Mathematical Foundations of Grammar Integration, Translation, and Residual-Driven Generation* (author: Hazime Sendo, 仙道一; Independent Researcher, Japan; ORCID [0009-0007-3285-0308](https://orcid.org/0009-0007-3285-0308)). 
 
@@ -24,7 +38,7 @@ Python 3.12 or newer (reference: 3.13 on Ubuntu 24.04; independent: CPython 3.12
 - `src/grammar_dynamics/` — residual-driven grammar dynamics (paper §5–§8.2): source, tests, tools, expected results.
 - `tests/`, `experiments/`, `examples/`, `results/`, `tools/` — top-level pointers (see the `README.md` in each).
 - `docs/` — licence status, Zenodo metadata draft, correspondence tables.
-- `manuscript/` — placeholder (the paper is not part of this release candidate).
+- `manuscript/` — placeholder; the research manuscript is not included in the v1.0.0 archive.
 - `SHA256SUMS.txt` — checksums of all files.
 
 ## 6. How to run (step by step, no programming knowledge needed)
@@ -61,10 +75,10 @@ Wall times depend on the machine; JSON environment fields differ; floating-point
 See paper §7 and §9: finite instances; leakage may be present or absent depending on typing; non-emptiness of leaked sets not guaranteed; properties 6, 7, 10 unresolved; no musical-naturalness evaluation.
 
 ## 11. Citation
-See `CITATION.cff`. No DOI is cited because none exists yet.
+See `CITATION.cff`. Cite Version 1.0.0 with [10.5281/zenodo.24830851](https://doi.org/10.5281/zenodo.24830851); the Concept DOI for all versions is [10.5281/zenodo.24830850](https://doi.org/10.5281/zenodo.24830850).
 
 ## 12. License
 Code: MIT (`LICENSE`). Original documents and figures: CC BY 4.0 (`LICENSE-DOCS.md`). Own data: CC BY 4.0 (`LICENSE-DATA.md`); third-party material is not included. See `docs/LICENSES_STATUS.md`.
 
 ## 13. Zenodo DOI
-Not issued. (Field to be filled after archiving.)
+Version 1.0.0: [10.5281/zenodo.24830851](https://doi.org/10.5281/zenodo.24830851) (published December 4, 2026). Concept DOI: [10.5281/zenodo.24830850](https://doi.org/10.5281/zenodo.24830850).

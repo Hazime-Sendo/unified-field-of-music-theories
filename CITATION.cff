@@ -1,7 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below. (Candidate: no DOI or repository URL has been issued yet.)"
-title: "Unified Field of Music Theories (UFMT) — Reproducibility Package"
+message: "If you use this software, please cite it as below."
+title: "Unified Field of Music Theories (UFMT): Mathematical Foundations of Grammar Integration, Translation, and Residual-Driven Generation — Reproducibility Package"
 version: 1.0.0
+date-released: 2026-12-04
+doi: "10.5281/zenodo.24830851"
+repository-code: "https://github.com/Hazime-Sendo/unified-field-of-music-theories"
 type: software
 authors:
   - family-names: Sendo
